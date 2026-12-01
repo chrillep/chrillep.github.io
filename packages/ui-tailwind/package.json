@@ -29,7 +29,7 @@
     "@types/react": "19.3.3",
     "eslint": "10.15.0",
     "eslint-config-custom": "workspace:*",
-    "postcss": "8.5.33",
+    "postcss": "8.5.34",
     "react": "19.3.1",
     "tailwind-config": "workspace:*",
     "tailwindcss": "4.3.5",
